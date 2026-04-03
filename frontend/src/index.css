@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-secondary: #422c00;
+  --color-outline-variant: #3b4a41;
+  --color-tertiary: #ffdedb;
+  --color-on-primary-fixed-variant: #005236;
+  --color-on-secondary-fixed-variant: #5f4100;
+  --color-outline: #84958a;
+  --color-tertiary-fixed: #ffdad7;
+  --color-inverse-on-surface: #2e3036;
+  --color-primary: #6effc0;
+  --color-surface: #111319;
+  --color-on-error-container: #ffdad6;
+  --color-on-surface: #e1e2ea;
+  --color-on-tertiary-fixed-variant: #920418;
+  --color-tertiary-fixed-dim: #ffb3af;
+  --color-surface-container: #1d2025;
+  --color-surface-bright: #36393f;
+  --color-surface-container-highest: #32353b;
+  --color-error-container: #93000a;
+  --color-error: #ffb4ab;
+  --color-background: #111319;
+  --color-on-primary-container: #006141;
+  --color-secondary-container: #bd8709;
+  --color-on-secondary-container: #392600;
+  --color-surface-container-lowest: #0b0e13;
+  --color-on-secondary-fixed: #271900;
+  --color-secondary: #f9bc46;
+  --color-inverse-primary: #006c49;
+  --color-on-primary-fixed: #002114;
+  --color-surface-container-low: #191c21;
+  --color-surface-tint: #00e29e;
+  --color-surface-variant: #32353b;
+  --color-surface-container-high: #272a30;
+  --color-surface-dim: #111319;
+  --color-primary-fixed-dim: #00e29e;
+  --color-on-tertiary: #68000d;
+  --color-on-primary: #003824;
+  --color-inverse-surface: #e1e2ea;
+  --color-secondary-fixed: #ffdea9;
+  --color-on-tertiary-fixed: #410005;
+  --color-primary-container: #00e5a0;
+  --color-on-surface-variant: #bacbbf;
+  --color-on-error: #690005;
+  --color-on-background: #e1e2ea;
+  --color-primary-fixed: #47ffb8;
+  --color-tertiary-container: #ffb7b3;
+  --color-secondary-fixed-dim: #f9bc46;
+  --color-on-tertiary-container: #a61924;
+
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Space Grotesk", sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+}
+
+@layer base {
+  body {
+      background-color: var(--color-background);
+      color: var(--color-on-surface);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      min-height: max(884px, 100dvh);
+  }
+}
+
+@layer utilities {
+  .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .map-canvas {
+      height: 60vh;
+      position: relative;
+  }
+  .glass-panel {
+      background: rgba(29, 32, 37, 0.7);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+  }
+}
